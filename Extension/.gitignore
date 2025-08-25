@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# Environment files (secrets/keys)
+.env
+
+# OS system files
+.DS_Store
+Thumbs.db
+
+# SQLite database (if you don’t want to share it)
+*.db

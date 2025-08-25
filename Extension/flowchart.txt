@@ -1,0 +1,38 @@
+1. Importing the packages
+2. Exploring the dataset 
+CKD dataset
+3. Data Processing
+Class for correcting misspelling of features and target columns
+Some features content seems to have the character
+Let's remove such character for the sake of consistency
+Class to be included in Transform Column pipeline for casting numeric columns to float64
+Class for downcasting last category value of features 'al' and 'sg'
+Class that handle imputation of NaN values in numeric features
+Class that handle imputation of NaN values in category features 
+Class to run feature selection depending on different strategies 
+4. Feature Selection (10 feature and 8 features)
+	- Selecting the X and y  Data
+5. Splitting the data to train and test
+6. Building the model with the term bias shows  the expected average score output by the model, based on the distribution of the training set. The rate of not_ckd(y=1) over the entire test set is 0.625
+
+	ExtraTree Classifier
+	Random Forest
+	AdaBoost CLassifier
+	XGBoost
+	Stacking Classifier (RF+ ExtraTRee with AdaBoost)
+
+7. Training and Building the model
+8. Flask Framework with Sqlite for signup and signin
+9. User gives input
+10. the given input preprocessed and with trained model is used for predicting the readmission
+11. final outcome is displayed
+
+Dataset Used Here: 
+https://github.com/petmoreno/Chronic_Kidney_Disease_Predictor/tree/master/Chronic_Kidney_Disease
+
+Extension
+----------
+In the base paper the author mentioned to use Chronic Kidney dataset with Machine learning models like ExtraTree Classifier, Random Forest, AdaBoost CLassifier, XGBoost which got  98.3 % of test accuracy for as per author, 
+As an extension we applied an ensemble method  combining the predictions of multiple individual models to produce a more robust and accurate final prediction. 
+However, we can further enhance the performance by exploring other ensemble techniques such as Stacking Classifier which got 100% accuracy,
+As an extension we can build the front end using the flask framework for user testing and with user authentication.
